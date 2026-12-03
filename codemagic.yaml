@@ -10,6 +10,10 @@ workflows:
       xcode: latest
 
     scripts:
+      - name: Generate iOS project
+        script: |
+          flutter create --platforms=ios --org se.handboll .
+
       - name: Get Flutter packages
         script: flutter pub get
 
